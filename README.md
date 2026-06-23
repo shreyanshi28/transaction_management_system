@@ -174,6 +174,13 @@ sh run.sh run
 Swagger should be available at http://localhost:8080/swagger
 ```
 
+Query to insert accounts
+
+INSERT INTO accounts
+  (id, account_number, customer_id, status, type, balance, version, partition_id, created_at, updated_at)
+VALUES
+  ('acc-001', 'ACC100001', 'cust-001', 'ACTIVE', 'SAVINGS', 50000.0000, 0, '202606', NOW(6), NOW(6)),
+  ('acc-002', 'ACC100002', 'cust-002', 'ACTIVE', 'SAVINGS',  5000.0000, 0, '202606', NOW(6), NOW(6));
 
 ---
 
